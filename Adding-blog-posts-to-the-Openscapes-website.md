@@ -60,7 +60,7 @@ image: image.png # this image should live in the the blog post's directory (fold
 
 **Note:** The `description` field includes a blank space, `" "` -- without including this, the website landing page blog listing preview will print out the first few lines of the post, which just makes things looks crowded. If the landing page blog listing is removed, including this blank description won't matter. The photo on the left (below) is the landing page listing when `description: " "` is **not** included in blog post yamls. The photo on the right is when `description: " "` **is** included in the blog post yamls
 
-<img width="550" alt="Screen Shot 2023-05-18 at 4 13 27 PM" src="https://github.com/Openscapes/website-new/assets/43836046/6e7f151b-abf5-44eb-9a1e-ed94b25c2b35"> <img width="550" alt="Screen Shot 2023-05-18 at 4 14 19 PM" src="https://github.com/Openscapes/website-new/assets/43836046/d5a3c434-1192-4443-a9c3-23343fd8bb50">
+<img width="500" alt="Screen Shot 2023-05-18 at 4 13 27 PM" src="https://github.com/Openscapes/website-new/assets/43836046/6e7f151b-abf5-44eb-9a1e-ed94b25c2b35"> <img width="500" alt="Screen Shot 2023-05-18 at 4 14 19 PM" src="https://github.com/Openscapes/website-new/assets/43836046/d5a3c434-1192-4443-a9c3-23343fd8bb50">
 
 ## Categories
 
