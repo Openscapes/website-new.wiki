@@ -72,7 +72,8 @@ Blog posts are tagged using the following categories (based off [initial discuss
 * `case-study`
 * `champions`
 * `coding`
-* `community` (a combo of "community-call" and "community-talk" from the original `blogdown` site)
+* `community-call`
+* `community` (was "community-talk" from the original `blogdown` site; still ongoing discussion on what to do with this one)
 * `conference`
 * `medium.com`
 * `nasa-framework`
