@@ -68,20 +68,20 @@ Unlike `{blogdown}`, which allowed for both **categories** and **tags** on indiv
 
 Blog posts are tagged using the following categories (based off [initial discussions with Julie](https://github.com/Openscapes/website-new/issues/9) and some decisions made on-the-fly by Sam):
 
-* art
-* case-study
-* champions
-* coding
-* community (a combo of "community-call" and "community-talk" from the original `blogdown` site)
-* conference
-* medium.com
-* nasa-frameworkd
-* newsletter
-* noaa-fisheries
-* quarto
-* study-group
+* `art`
+* `case-study`
+* `champions`
+* `coding`
+* `community` (a combo of "community-call" and "community-talk" from the original `blogdown` site)
+* `conference`
+* `medium.com`
+* `nasa-framework`
+* `newsletter`
+* `noaa-fisheries`
+* `quarto`
+* `study-group`
 
 The following categories/tags have been commented out so that they no longer appear (but can still be uncommented if we decide they're important to include):
 
-* impact
-* how-to 
+* `impact`
+* `how-to`
