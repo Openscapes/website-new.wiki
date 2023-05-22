@@ -108,3 +108,10 @@ This generally works really well, however the image won't stretch larger than it
 I (Sam) have *not yet* figured out a way to correct this (aside from saving the image at a larger size), so this is currently a persistent problem.
 
 ## Open landscapes on the [Gallery](https://github.com/Openscapes/website-new/blob/main/gallery.qmd) page
+
+The [gallery page](https://github.com/Openscapes/website-new/blob/main/gallery.qmd) opens with the four main landscape art images. The original `blogdown` site allowed users to click on one of these images to open at high resolution in a new tab. I (Sam) was unsure how to do this using `include_graphics()`, so I stuck with the same syntax as the original site (`target="_blank"` opens the link in a new tab). For example: 
+
+```
+<a href="images/banner_imgs/original_banners/horst_openscapes_grassland_1500px.png" target="_blank">
+![](images/banner_imgs/original_banners/horst_openscapes_grassland_1500px.png){fig-align="center" width="100%"}
+```
