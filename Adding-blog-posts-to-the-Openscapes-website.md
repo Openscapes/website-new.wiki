@@ -42,12 +42,12 @@ This file lives inside the `/blog` directory (i.e. `/blog/_metadata.yml`). Any m
 
 # Blog post YAML
 
-Blog post-level metadata options are specified in the YAML metadata header of each `index.qmd` file. They all have this general structure:
+Blog post-level metadata options are specified in the YAML metadata header of each `index.qmd` file. They all have this general structure (though you're not limited to these YAML options):
 
 ```
 ---
 title: "blog post title"
-description: " " 
+description: "an optional short description" 
 author: Author1, Author2, etc.
 date: YYYY-MM-DD
 categories:
@@ -57,10 +57,6 @@ categories:
 image: image.png # this image should live in the the blog post's directory (folder); otherwise, specify a relative file path
 ---
 ```
-
-**Note:** The `description` field includes a blank space, `" "` -- without including this, the website landing page blog listing preview will print out the first few lines of the post, which just makes things looks crowded. If the landing page blog listing is removed, including this blank description won't matter. The photo on the top (below) is the landing page listing when `description: " "` is **not** included in blog post yamls. The photo on the bottom is when `description: " "` **is** included in the blog post yamls
-
-<img width="500" alt="Screen Shot 2023-05-18 at 4 13 27 PM" src="https://github.com/Openscapes/website-new/assets/43836046/6e7f151b-abf5-44eb-9a1e-ed94b25c2b35"> <img width="500" alt="Screen Shot 2023-05-18 at 4 14 19 PM" src="https://github.com/Openscapes/website-new/assets/43836046/d5a3c434-1192-4443-a9c3-23343fd8bb50">
 
 ## Categories
 
@@ -73,16 +69,12 @@ Blog posts are tagged using the following categories (based off [initial discuss
 * `champions`
 * `coding`
 * `community-call`
-* `community` (was "community-talk" from the original `blogdown` site; still ongoing discussion on what to do with this one)
 * `conference`
+* `how-we-work`
 * `medium.com`
 * `nasa-framework`
 * `newsletter`
 * `noaa-fisheries`
+* `pathways`
 * `quarto`
 * `study-group`
-
-The following categories/tags have been commented out so that they no longer appear (but can still be uncommented if we decide they're important to include):
-
-* `impact`
-* `how-to`
