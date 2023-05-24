@@ -11,7 +11,7 @@ After some [brainstorming](https://github.com/Openscapes/website-new/issues/6) a
 5. In RStudio's Files pane, I'd use the **Create a new folder** button to add a folder. I named folders using the following convention: `YYYY-MM-DD-short-name`, which is a combo of the date found in the `.md` YAML + the name of the `.md` file itself. (e.g. `/2023-05-18-mentor-coach`)
 6. I'd then open this new folder inside RStudio's Files pane, then use the **Create a new blank file in current directory** button to add a **Quarto Doc**. I'd name this new file, `index.qmd`.
 7. `index.qmd` is automatically opened in the RStudio console when created. I'd then paste the contents from my clipboard into this new file.
-8. Some minor adjustments to the YAML were necessary: (a) adding `description: " "` (see [below](https://github.com/Openscapes/website-new/wiki/_new#blog-post-yaml) for details), (b) deleting the `tags` option so that all keywords were combined under the `categories` option (see more about categories [below](https://github.com/Openscapes/website-new/wiki/_new#categories)), (c) changing the `banner` option to `image` (d) updating the file path to the image (see #3 in [this section](https://github.com/Openscapes/website-new/wiki/_new#adding-a-new-blog-post) below for more details).
+8. Some minor adjustments to the YAML were necessary: (a) deleting the `tags` option so that all keywords were combined under the `categories` option (see more about categories [below](https://github.com/Openscapes/website-new/wiki/_new#categories)), (b) changing the `banner` option to `image` (c) updating the file path to the image (see #3 in [this section](https://github.com/Openscapes/website-new/wiki/_new#adding-a-new-blog-post) below for more details).
 9. Once complete, I moved the `.md` file from `/TODO` to `/DONE`, then repeated with the next post.
 
 # Blog organizational structure
@@ -26,7 +26,15 @@ A roadmap of the **website-new** repo, indicating where all blog-related files s
 
 <img width="750" alt="Screen Shot 2023-05-18 at 3 01 46 PM" src="https://github.com/Openscapes/website-new/assets/43836046/facc4f43-2c53-4fbb-8a84-cfbabacb036f">
 
-Here, you can control the general appearance/layout of the listing page (e.g. where this listing pulls posts from, how posts are sorted, what information is displayed on the listing page, etc.)
+Here, you can control the general appearance/layout of the listing page (e.g. where this listing pulls posts from, how posts are sorted, what information is displayed on the listing page, etc.). Explore the [Quarto documentation](https://quarto.org/docs/websites/website-listings.html) to learn more about listing options.
+
+## Home page listing
+
+There's also a "mini" listing on the landing page, which displays the most recent nine blog posts (across three pages): 
+
+![Screen Shot 2023-05-23 at 4 23 06 PM](https://github.com/Openscapes/website-new/assets/43836046/9e8226db-c675-43f8-8d64-c067fd8e6965)
+
+This too will be automatically updated when a new blog post is added. **Note:** it *appears* as though blog posts must be written in `.qmd` files for them to appear here (`.rmd` files weren't showing up) -- this may have been user error, but be mindful. Configuration for this mini listing is done in the YAML of [`index.qmd`](https://github.com/Openscapes/website-new/blob/main/index.qmd).
 
 # Adding a new blog post
 
