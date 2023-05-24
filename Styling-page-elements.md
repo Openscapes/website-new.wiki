@@ -56,6 +56,8 @@ $footer-bg: $medium-gray2; // footer background color
 $link-color: $blue; // hyperlink color
 ```
 
+Explore additional [Quarto Sass variables](https://quarto.org/docs/output-formats/html-themes.html#sass-variables) and add to the above list, if desired.
+
 ## Define CSS rules for finer-tuned control over the appearance of elements
 
 `.scss` files allow us to write *both* sass variables and css rules all in the same stylesheet (**note:** you can *only* write css in a `.css` file). CSS rules must be written under the `/*-- scss:rules --*/` heading.
@@ -70,11 +72,11 @@ where:
 
 - **Selectors** select the HTML element(s) you want to style (e.g. level one headings, `<h1>`)
 - **Declarations** sit inside curly brackets, `{}`, and are made up of **property** and **value** pairs. Each pair specifies the property of the HTML element(s) you’re selecting (e.g. the color property of the element `<h1>`), and a value you’d like to assign to that property (e.g. `green`)
-- A property and its corresponding value are separated by a colon, :. Declarations end with a semicolon, `;`
+- A property and its corresponding value are separated by a colon, `:`. Declarations end with a semicolon, `;`
 
 There are different [*types* of CSS selectors](https://ucsb-meds.github.io/customizing-quarto-websites/#/selector-types), though this stylesheet currently defines only **element** selectors (like the example above) and **class selectors**:
 
-- **Element selectors:** these select all HTML elements with the specified element name (e.g. in the above example, **all** `<h1>` elements will be the color green and included some additional spacing between letters -- **note:** even though we're using markdown syntax (`#`) to define our `<h1>` elements, this rule will still apply!). After writing a CSS rule (in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using an element selector, you *do not* need to do anything else -- the rule will automatically be applied to any elements that match that selector.
+- **Element selectors:** these select all HTML elements with the specified element name (e.g. in the above example, **all** `<h1>` elements will be the color green and include some additional spacing between letters -- **note:** even though we're using markdown syntax (`#`) to define our `<h1>` elements, this rule will still apply!). After writing a CSS rule (in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using an element selector, you *do not* need to do anything else -- the rule will automatically be applied to any elements that match that selector.
 - **Class selectors:** these select elements with a specific class attribute. Class selectors are written using the following syntax:
 
 ```
@@ -98,7 +100,7 @@ Two example class selectors written/used in the Openscapes website are:
 }
 ```
 
-After writing a CSS rule (in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using a class selector, you **must** apply them to the elements you'd like to style on your webpage `.qmd` files. Read on for instructions on how to apply classes to style elements.
+After writing a CSS rule (in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using a class selector, you **must** apply them to the elements you'd like to style on your webpage `.qmd` files. Read on for instructions on how to apply classes to style elements.
 
 ## Apply css selectors to style page elements using divs and spans 
 
