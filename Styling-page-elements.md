@@ -141,7 +141,7 @@ This text will be underlined blue and centered on the page
 
 
 
-## A more concrete example:
+# A more concrete example:
 
 Below are a few class selectors defined in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss) and a `.qmd` file where those styles are applied to text elements using both divs and spans:
 
