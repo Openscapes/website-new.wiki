@@ -44,7 +44,7 @@ Define additional colors by adding to this list, or update existing color variab
 
 ## Use Quarto's Sass variables, where possible, to customize the website theme:
 
-Quarto provides a number of [Sass variables](https://quarto.org/docs/output-formats/html-themes.html#sass-variables) which make it easy to update the website's overall theme (e.g. page background color, navbar/footer colors, hyperlink color, appearance of code blocks, etc.). These Sass variables should also be defined in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss) under the `/*-- scss:defaults --*/` heading (all sass variables must live beneath this heading). Our stylesheet currently defines the following Quarto Sass variables:
+Quarto provides a number of predefined [Sass variables](https://quarto.org/docs/output-formats/html-themes.html#sass-variables) which make it easy to update the website's overall theme (e.g. page background color, navbar/footer colors, hyperlink color, appearance of code blocks, etc.). These Sass variables should also be defined in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss) under the `/*-- scss:defaults --*/` heading (all sass variables must live beneath this heading). Our stylesheet currently sets values to the following Quarto Sass variables (where the values are our color variables, described above):
 
 (**note:** `//` is used to denote a code comment in a `.scss` file)
 
@@ -60,19 +60,64 @@ $link-color: $blue; // hyperlink color
 
 ## Define CSS rules for finer-tuned control over the appearance of elements
 
+`.scss` files allow us to write *both* sass variables and css rules all in the same stylesheet (**note:** you can *only* write css in a `.css` file). CSS rules must be written under the `/*-- scss:rules --*/` heading.
+
+### A very brief intro to CSS
+
+Here's the basic structure of a CSS rule:
+
+<img width="462" alt="Screen Shot 2023-05-24 at 6 49 21 AM" src="https://github.com/Openscapes/website-new/assets/43836046/ce43df10-a430-4d09-8c42-8f8d39f5893c">
+
+where:
+
+- **Selectors** select the HTML element(s) you want to style (e.g. level one headings, `<h1>`)
+- **Declarations** sit inside curly brackets, `{}`, and are made up of **property** and **value** pairs. Each pair specifies the property of the HTML element(s) you’re selecting (e.g. the color property of the element `<h1>`), and a value you’d like to assign to that property (e.g. `green`)
+- A property and its corresponding value are separated by a colon, :. Declarations end with a semicolon, `;`
+
+There are different [*types* of CSS selectors](https://ucsb-meds.github.io/customizing-quarto-websites/#/selector-types), though this stylesheet currently defines only **element** selectors (like the example above) and **class selectors**:
+
+- **Element selectors:** these select all HTML elements with the specified element name (e.g. in the above example, **all** `<h1>` elements will be the color green and included some additional spacing between letters -- **note:** even though we're using markdown syntax (`#`) to define our `<h1>` elements, this rule will still apply!). After writing a CSS rule (in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using an element selector, you *do not* need to do anything else -- the rule will automatically be applied to any elements that match that selector.
+- **Class selectors:** these select elements with a specific class attribute. Class selectors are written using the following syntax:
+
+```
+.class {
+  declaration1: value;
+  declaration2: value;
+}
+```
+
+Two example class selectors written/used in the Openscapes website are:
+
+```
+.blue-underline { // underline text with a blue line
+  text-decoration: underline $blue;
+  text-underline-offset: 10px; 
+  text-decoration-thickness: 4px;
+}
+
+.center-text { // center text
+  text-align: center;
+}
+```
+
+After writing a CSS rule (in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using a class selector, you **must** apply them to the elements you'd like to style on your webpage `.qmd` files. Read on for instructions on how to apply classes to style elements.
+
 ## Apply css selectors to style page elements using divs and spans 
 
 Apply styles to sections of text using divs or spans:
 
-### Div, `:::{.selector} text :::`
+### Use divs to apply styles to a region of a document 
 
-**Using HTML tags & css selectors:**
+Divs are used throughout the Openscapes website to style paragraphs using the syntax:
+
 ```
-<p class="blue-underline">This text will be underlined blue</p>
-<p class="blue-underline center-text">This text will be underlined blue and centered on the page</p>
+::: {.class}
+My paragraph
+:::
 ```
 
-**Versus using Quarto `divs`:**
+For example:
+
 ```
 ::: {.blue-underline}
 This text will be underlined blue
@@ -83,13 +128,71 @@ This text will be underlined blue and centered on the page
 :::
 ```
 
-### Span, `[text]{.selector}`
+**Note:** rainbow divs are a new feature of the latest version(s) of RStudio (similar to rainbow parentheses) making it easier to keep track of the start and end of divs! 
+
+**Another note:** You *can* use HTML tags & selectors to style elements, but for consistency, we stick with the Quarto div syntax (above). The above example translates to the following HTML:
+
+```
+<p class="blue-underline">This text will be underlined blue</p>
+<p class="blue-underline center-text">This text will be underlined blue and centered on the page</p>
+```
+
+### Use spans to apply styles to a region of text
 
 
 
-## using CSS classes
+## A more concrete example:
 
-Here's an example `.qmd` file with text styled with some of our css class selectors (defined in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss))
+Below are a few class selectors defined in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss) and a `.qmd` file where those styles are applied to text elements using both divs and spans:
+
+### **`styles.scss`**
+
+```
+/*-- scss:defaults --*/
+
+$medium-gray1: #999999;
+$medium-gray2: #555555; 
+$blue: #38A7BB;
+$light-yellow: #FFF6E1;
+
+/*-- scss:rules --*/
+
+.blue-underline { 
+  text-decoration: underline $blue;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 4px;
+}
+
+.medium-body-text {
+  font-size: 25px;
+}
+
+.caption-text { 
+  font-size: 15px;
+  color: $medium-gray2;
+}
+
+.blue-text {
+  color: $blue;
+}
+
+.medium-gray1-text{
+  color: $medium-gray1;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.yellow-bg { 
+  background-color: $light-yellow;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 5px;
+  padding-left: 8px;
+  border-radius: 15px;
+}
+```
 
 ### **`.qmd` file:**
 
@@ -141,4 +244,3 @@ This text is mostly gray but the last word is colored [blue]{.blue-text}
 
 <img width="600" alt="Screen Shot 2023-05-23 at 10 36 50 PM" src="https://github.com/Openscapes/website-new/assets/43836046/44aaae65-afa2-4571-8260-01b38179eed9">
 
-## adding new CSS classes
