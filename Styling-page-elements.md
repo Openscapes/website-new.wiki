@@ -139,7 +139,23 @@ This text will be underlined blue and centered on the page
 
 ### Use spans to apply styles to a region of text
 
+Spans aren't used heavily (or at all?) yet in the Openscapes website, but they're an option worth knowing about! They use the syntax:
 
+```
+[some text]{.class}
+```
+
+For example:
+
+```
+Here is some text where just the last word is colored [blue]{.blue-text}
+```
+
+**Note:** You *can* use HTML spans to apply this type of inline styling, but for consistency, we stick with the Quarto span syntax (above). The above example translates to the following HTML:
+
+```
+<p>Here is some text where just the last word is colored <span style="blue-text">blue</span></p>
+```
 
 # A more concrete example:
 
