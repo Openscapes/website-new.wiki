@@ -1,5 +1,3 @@
-WORK IN PROGRESS (currently a unorganized brain dump)!
-
 # Styling webpage elements 
 
 Styling elements on the Openscapes website is accomplished using a mix of markdown syntax, [Sass](https://sass-lang.com/) variables, and [CSS](https://www.w3.org/Style/CSS/Overview.en.html) rules. Sass variables and CSS rules are written in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss) (aka our "stylesheet"). A stylesheet(s) is applied to the site in the [`_quarto.yml` file](https://github.com/Openscapes/website-new/blob/main/_quarto.yml) under the `format` section:
