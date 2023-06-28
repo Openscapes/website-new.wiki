@@ -85,7 +85,7 @@ To use the `.caption-text` and `.center-text` class selectors to style caption t
 :::
 ```
 
-**For an real "in-the-wild" example of using both `knitr::include_graphics()` + code chunk options for rendering an image *and* `.caption-text` and `.center-text` for adding/styling caption text, see [lines 25-35 on the `champions_program.qmd` file](https://github.com/Openscapes/website-new/blob/main/champions_program.qmd).** 
+**For an real "in-the-wild" example of using both `knitr::include_graphics()` + code chunk options for rendering an image *and* `.caption-text` and `.center-text` for adding/styling caption text, see [lines 62-76 on the `gallery.qmd` file](https://github.com/Openscapes/website-new/blob/326a650a734905c81d286a0739328a5dc7c7f707/gallery.qmd#L62-L76).** 
 
 # Exceptions to using `knitr::include_graphics()`
 
