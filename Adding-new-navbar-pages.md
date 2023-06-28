@@ -17,7 +17,7 @@ The following instructions focus on updating the website navbar.
 ## File organization conventions
 
 - `index.qmd` is the website landing page and should (must?) live in the project's root directory
-- all other webpage `.qmd` files (except for events and blog posts) also live in the root directory -- these *can* get moved into a subdirectory if desired
+- all other webpage `.qmd` files (except for events and blog posts) also live in the root directory -- these *can* get moved into a subdirectory if desired (but you'll have to update file paths to each of them in the `_quarto.yml` file).
 
 ## Adding new pages to the navbar
 
