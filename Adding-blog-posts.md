@@ -34,7 +34,7 @@ There's also a "mini" listing on the landing page, which displays the most recen
 
 ![Screen Shot 2023-05-23 at 4 23 06 PM](https://github.com/Openscapes/website-new/assets/43836046/9e8226db-c675-43f8-8d64-c067fd8e6965)
 
-This too will be automatically updated when a new blog post is added. **Note:** it *appears* as though blog posts must be written in `.qmd` files for them to appear here (`.rmd` files weren't showing up) -- this may have been user error, but be mindful. Configuration for this mini listing is done in the YAML of [`index.qmd`](https://github.com/Openscapes/website-new/blob/main/index.qmd).
+This too will be automatically updated when a new blog post is added. **Note:** it *appears* as though blog posts must be written in `.qmd` files for them to appear here (`.rmd` files weren't showing up) -- this may have been user error, but be mindful. Configuration for this mini listing is done in the YAML of [`index.qmd`](https://github.com/Openscapes/website-new/blob/326a650a734905c81d286a0739328a5dc7c7f707/index.qmd#L8C9-L19).
 
 # Adding a new blog post
 
