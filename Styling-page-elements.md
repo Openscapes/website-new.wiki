@@ -76,7 +76,7 @@ where:
 
 There are different [*types* of CSS selectors](https://ucsb-meds.github.io/customizing-quarto-websites/#/selector-types), though this stylesheet currently defines only **element** selectors (like the example above) and **class selectors**:
 
-- **Element selectors:** these select all HTML elements with the specified element name (e.g. in the above example, **all** `<h1>` elements will be the color green and include some additional spacing between letters -- **note:** even though we're using markdown syntax (`#`) to define our `<h1>` elements, this rule will still apply!). After writing a CSS rule (in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using an element selector, you *do not* need to do anything else -- the rule will automatically be applied to any elements that match that selector.
+- **Element selectors:** these select all HTML elements with the specified element name (e.g. in the above example, **all** `<h1>` elements will be the color green and include some additional spacing between letters -- **note:** even though we're using markdown syntax (`#`) to define our `<h1>` elements, this rule will still apply!). After writing a CSS rule (in [`styles.scss`](https://github.com/Openscapes/website-new/blob/main/styles.scss)) using an element selector, you *do not* need to do anything else -- the rule will automatically be applied to any elements that match that selector (you can think of it as updating the default appearance of an HTML element).
 - **Class selectors:** these select elements with a specific class attribute. Class selectors are written using the following syntax:
 
 ```
