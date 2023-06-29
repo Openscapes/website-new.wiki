@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 # What are redirects?
 
 Redirects send users from one URL (a URL that a user typed into the browser, clicked on, or otherwise requested) to another, new destination URL. Website maintainers often create redirects when content is moved to a new URL. 
