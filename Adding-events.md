@@ -1,8 +1,10 @@
-WORK IN PROGRESS
+## A note on the history of Openscapes events
 
-## Porting events from the original [events website](https://openscapes.github.io/events/) & other notes
+Openscapes events used to live in a separate Quarto blog, hosted at [openscapes.github.io/events](https://openscapes.github.io/events/) ([GitHub repo](https://github.com/Openscapes/events)). We decided to integrate the events blog into the new [openscapes.org](https://openscapes.org/) Quarto site during the porting process. Now, all past and future events will be shared on the Events listing at [**openscapes.org/events**](https://openscapes.org/events.html).
 
-Openscapes events used to live in a separate Quarto blog, hosted at <https://openscapes.github.io/events/> ([GitHub repo](https://github.com/Openscapes/events)).
+Porting events from the original events blog to the new Openscapes website was relatively straightforward -- it involved copying (and slightly modifying) the [listing page](https://github.com/Openscapes/events/blob/main/index.qmd), as well as the [folder of events (`posts/`)](https://github.com/Openscapes/events/tree/main/posts) from the original [`events` repository](https://github.com/Openscapes/events/tree/main) to the [`website-new` repository](https://github.com/Openscapes/website-new). 
+
+We had hoped to take down the original [openscapes.github.io/events](https://openscapes.github.io/events/) site and create redirects for all URLs to the new [openscapes.org/events](https://openscapes.org/events.html) posts. *However*, redirects didn't seem to work when the original site was decommissioned (e.g. going to <https://openscapes.github.io/events/posts/2023-05-08-reflections/> would result in a 404 error rather than redirecting to <https://openscapes.org/events/2023-05-08-reflections/>. For now, the original events site will remain live, but the [GitHub repo](https://github.com/Openscapes/events) notes that the site has been deprecated and directs visitors to the new [**openscapes.org/events**](https://openscapes.org/events.html) page.
 
 ## Events organizational structure
 
