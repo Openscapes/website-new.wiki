@@ -107,7 +107,7 @@ Redirects are not (at the time of writing this, 6/29/2023) working for events. R
 
 # BONUS: Reformatting list of blog post redirects from `_redirects` to `netlify.toml` file format
 
-Julie taught Sam about regular expressions (regex) and Sam had the perfect opportunity to practice using them for reformatting content in our original `_redirects` file to the new `netlify.toml` file format. Sam documented her steps for doing so in [issue #36](https://github.com/Openscapes/website-new/issues/36#issuecomment-1603428764) for future reference, and copied them below for safe keeping. Maybe these may be helpful to someone somewhere someday 😃 .
+Julie taught Sam about regular expressions (regex) and Sam had the perfect opportunity to practice using them for reformatting content in our original `_redirects` file to the new `netlify.toml` file format. Sam documented her steps for doing so in [issue #36](https://github.com/Openscapes/website-new/issues/36#issuecomment-1603428764) for future reference, and copied them below for safe keeping. Maybe these notes prove to be helpful to someone somewhere someday 😃 .
 
 ---
 
