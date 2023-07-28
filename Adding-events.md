@@ -58,6 +58,10 @@ image: image.png # this image should live in the the event post's directory (fol
 ---
 ```
 
+## Draft posts
+
+Adding `draft: true` to the YAML means when the site is built you won’t see it on the listing page but can find it at the direct url!
+
 ## Categories
 
 At the time of this website's initial deployment, events are tagged using the following categories (based off [initial discussions with Julie](https://github.com/Openscapes/website-new/issues/9)):
