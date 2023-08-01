@@ -73,16 +73,14 @@ Unlike `{blogdown}`, which allowed for both **categories** and **tags** on indiv
 Blog posts are tagged using the following categories (based off [initial discussions with Julie](https://github.com/Openscapes/website-new/issues/9) and some decisions made on-the-fly by Sam):
 
 * `art`
-* `case-study`
+* `blog`
 * `champions`
 * `coding`
 * `community-call`
 * `conference`
 * `how-we-work`
-* `medium.com`
 * `nasa-framework`
 * `newsletter`
 * `noaa-fisheries`
 * `pathways`
 * `quarto`
-* `study-group`
