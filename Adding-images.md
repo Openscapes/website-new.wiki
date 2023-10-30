@@ -27,15 +27,33 @@ Events operate just like blog posts! Store images in the folder with the event p
 
 The Openscapes website was originally built using `{blogdown}`, which used a different file organizational structure. Rather than saving blog post images alongside the blog post file, all images were saved in `./img/blog/`. Because sorting through these images and adding them to the appropriate blog post folder is very time-consuming, we decided to leave all images there and specify relative file paths from blog posts to this images in this folder. **We will not be adding images to this folder moving forward.**
 
-# Using `knitr::include_graphics()` to add an image to the body of a webpage
+# Adding images to the website and/or blog posts
 
-There are a number of ways to add images to webpages (e.g. Markdown syntax, `![]()`, the HTML `<img>` tag), however, I find the [`knitr::include_graphics()` function](https://rdrr.io/cran/knitr/man/include_graphics.html) to be quite intuitive and clean.
+There are a number of ways to add images to webpages (e.g. Markdown syntax, `![]()`, the HTML `<img>` tag, the [`knitr::include_graphics()` function](https://rdrr.io/cran/knitr/man/include_graphics.html)).
 
 During the website porting process, all images included on the main webpages (i.e. all pages except events and blog posts), were updated so that they are now being embedded using `include_graphics()` (the `blogdown` site used primarily markdown or HTML tags). A very small handful of blog posts were also updated. **Please see [this issue](https://github.com/Openscapes/website-new/issues/11) for why the switch to `include_graphics()` was made.** 
 
-***Using `include_graphics()` for adding images on all pages, including blog posts and events, is recommended moving forward.***
+*Update 2023-10-31*
 
-## Adding an image
+***However***, for portability reasons, we recommend using the language (e.g. R, Python) agnostic **markdown syntax** moving forward for any blog posts / events. See below for instructions on how to embed images:
+
+## OPTION 1 (RECOMMENDED): Embed images using **markdown syntax**
+
+The general syntax looks likes this:
+
+```
+![](file/path/to/image)
+```
+
+All images should have [alt text](https://moz.com/learn/seo/alt-text#:~:text=What%20is%20alt%20text%3F,the%20content%20of%20your%20page.), and optionally, you can center the image on the page and/or adjust the size. To do that, use the following syntax:
+
+```
+::: {.center-text}
+![](file/path/to/image){width="85%" fig-alt="alt text goes here"}
+:::
+```
+
+## OPTION 2: Embed images using `knitr::include_graphics()` 
 
 To add an image using `include_graphics()`, follow these steps:
 
@@ -62,22 +80,42 @@ Here's what the above code chunk options are doing:
 - `out-width`: adjust size of image (I usually start at 100%, then adjust from there)
 - `fig-alt`: for adding alt text
 
-## Adding captions
+# Adding captions below embedded images
 
-You may also include the `fig-cap` option within your code chunk to add a figure caption below the rendered image. *However*, I haven't found a way to center the text below the image and it's also a fairly light gray color. As an alternative, I've defined two CSS class selectors (see `.caption-text` *(which applies a dark gray font color and a smaller font size to text)* and `.center-text` *(which centers text)* in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)), which can be used to style caption text outside of the code chunk. See how the text is rendered differently when using the `fig-cap` option (top caption) vs. the `.caption-text` and `.center-text` class selectors (bottom caption) in the screenshot below:
+Both markdown syntax, `![]()` and `knitr::include_graphics()` allow you to define a figure caption:
+
+**Markdown:**
+
+```
+![This is my figure caption](file/path/to/image)
+```
+
+**`knitr`**
+```
+#| fig-cap: "This is my figure caption"
+knitr::include_graphics("file/path/to/image")
+```
+
+When using markdown, caption text is rendered smaller than body text, is a lighter gray color, and is centered below your image (which is all great!). When using `knitr`, caption text is rendered smaller, left-aligned, and a *very* light gray color (not so great).
+
+***We recommend using markdown syntax for adding figure captions, `![This is my figure caption]()`***
+
+If you are using `knitr`, we recommend the following option for adding a figure caption:
+
+We've defined two CSS class selectors (see `.caption-text` *(which applies a dark gray font color and a smaller font size to text)* and `.center-text` *(which centers text)* in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)), which can be used to style caption text outside of a code chunk. See how the text is rendered differently when using the `fig-cap` option (top caption) vs. the `.caption-text` and `.center-text` class selectors (bottom caption) in the screenshot below:
 
 <img width="750" alt="Screen Shot 2023-05-22 at 8 24 37 AM" src="https://github.com/Openscapes/website-new/assets/43836046/54d8d935-3c31-425f-b252-c525f00f4cd3">
 
 To use the `.caption-text` and `.center-text` class selectors to style caption text, follow these steps:
 
-1. Create a [`div`](https://quarto.org/docs/authoring/markdown-basics.html#divs-and-spans) and call whichever classes you'd like to apply (for captions, that's `.caption-text` and `.center-text` using the following syntax:
+1. Create a [`div`](https://quarto.org/docs/authoring/markdown-basics.html#divs-and-spans) below where you've embedded your image and call whichever classes you'd like to apply (for captions, that's `.caption-text` and `.center-text` using the following syntax:
 
 ```
 ::: {.caption-text .center-text}
 :::
 ```
 
-2. Add text that you'd like to style inside the fences (`:::`)
+2. Add text that you'd like to style inside the fences (`:::`).
 
 ```
 ::: {.caption-text .center-text}
@@ -87,9 +125,9 @@ To use the `.caption-text` and `.center-text` class selectors to style caption t
 
 **For an real "in-the-wild" example of using both `knitr::include_graphics()` + code chunk options for rendering an image *and* `.caption-text` and `.center-text` for adding/styling caption text, see [lines 62-76 on the `gallery.qmd` file](https://github.com/Openscapes/website-new/blob/326a650a734905c81d286a0739328a5dc7c7f707/gallery.qmd#L62-L76).** 
 
-# Exceptions to using `knitr::include_graphics()`
+# Exceptions
 
-There are a couple of places where we do *not* use `include_graphics()` to add images, detailed below: 
+There are a couple of places where we do *not* use `knitr::include_graphics()` or markdown syntax to add images, detailed below: 
 
 ## Adding banner images
 
