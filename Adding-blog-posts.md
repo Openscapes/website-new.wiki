@@ -70,7 +70,7 @@ image: image.png # this image should live in the the blog post's directory (fold
 
 Unlike `{blogdown}`, which allowed for both **categories** and **tags** on individual blog posts, Quarto blogs only support `categories`. Any tags & categories from the old site were merged under the `categories` YAML option, as shown above. List as many as you'd like here.
 
-Blog posts are tagged using the following categories (based off [initial discussions with Julie](https://github.com/Openscapes/website-new/issues/9) and some decisions made on-the-fly by Sam):
+Blog posts are tagged using the following categories (based off [initial discussions with Julie](https://github.com/Openscapes/website-new/issues/9), some decisions made on-the-fly by Sam, updated by Stef):
 
 * `art`
 * `blog`
@@ -84,3 +84,5 @@ Blog posts are tagged using the following categories (based off [initial discuss
 * `noaa-fisheries`
 * `pathways`
 * `quarto`
+* `reflections`
+* `water-boards`
