@@ -153,3 +153,21 @@ The [gallery page](https://github.com/Openscapes/website-new/blob/main/gallery.q
 <a href="images/banner_imgs/original_banners/horst_openscapes_grassland_1500px.png" target="_blank">
 ![](images/banner_imgs/original_banners/horst_openscapes_grassland_1500px.png){fig-align="center" width="100%"}
 ```
+
+# Wrap text around an image
+
+To wrap text around an image, for example, when adding a bio beside a headshot in a blog post, we use Quarto's "2 column" strategy. [forum.posit.co post](https://forum.posit.co/t/picture-and-text-side-by-side-on-quarto/147682/5) shows code below. Full docs here: [quarto.org/docs/output-formats/page-layout.html#css-grid](https://quarto.org/docs/output-formats/page-layout.html#css-grid)
+
+```
+::: {.grid}
+
+::: {.g-col-4}
+This column takes 1/3 of the page
+:::
+
+::: {.g-col-8}
+This column takes 2/3 of the page
+:::
+
+:::
+```
