@@ -100,6 +100,13 @@ When using markdown, caption text is rendered smaller than body text, is a light
 
 ***We recommend using markdown syntax for adding figure captions, `![This is my figure caption]()`***
 
+In Quarto, a caption on a centered image will be left-aligned. To center the caption below an image, try:
+```
+::: {style="text-align:center;"}
+![Caption text](https://quarto.org/quarto.png)
+:::
+```
+
 If you are using `knitr`, we recommend the following option for adding a figure caption:
 
 We've defined two CSS class selectors (see `.caption-text` *(which applies a dark gray font color and a smaller font size to text)* and `.center-text` *(which centers text)* in [styles.scss](https://github.com/Openscapes/website-new/blob/main/styles.scss)), which can be used to style caption text outside of a code chunk. See how the text is rendered differently when using the `fig-cap` option (top caption) vs. the `.caption-text` and `.center-text` class selectors (bottom caption) in the screenshot below:
