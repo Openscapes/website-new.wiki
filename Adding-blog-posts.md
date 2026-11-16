@@ -58,10 +58,7 @@ title: "blog post title"
 description: "an optional short description" 
 author: Author1, Author2, etc.
 date: YYYY-MM-DD
-categories:
-  - community # list as many categories as you'd like
-  - champions
-  - noaa-fisheries
+categories: [blog, noaa-fisheries, nasa-framework]
 image: image.png # this image should live in the the blog post's directory (folder); otherwise, specify a relative file path
 ---
 ```
@@ -78,6 +75,7 @@ Blog posts are tagged using the following categories (based off [initial discuss
 * `coding`
 * `community-call`
 * `conference`
+* `esa`
 * `how-we-work`
 * `nasa-framework`
 * `newsletter`
